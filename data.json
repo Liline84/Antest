@@ -1,0 +1,145 @@
+{
+  "generalSettings": {
+    "siteName": "PAULYON",
+    "siteTagline": "Produits et services numériques en Haïti",
+    "canonicalDomain": "https://paulyon.vercel.app",
+    "defaultLang": "fr",
+    "copyrightYear": 2026,
+    "currentCurrency": "HTG",
+    "whatsappNumber": "+50941172815",
+    "emailContact": "contact.paulyon@gmail.com",
+    "address": "Ruelle Flora, Madeline, Cap-Haïtien, Nord, Haïti, W.I",
+    "priceNote": "Tarifs de départ. Devis définitif après discussion sur WhatsApp."
+  },
+  "socialLinks": [
+    {
+      "platform": "WhatsApp",
+      "url": "https://wa.me/50941172815",
+      "iconClass": "fa-brands fa-whatsapp"
+    },
+    {
+      "platform": "Facebook",
+      "url": "",
+      "iconClass": "fa-brands fa-facebook-f"
+    },
+    {
+      "platform": "Instagram",
+      "url": "",
+      "iconClass": "fa-brands fa-instagram"
+    }
+  ],
+  "languages": [
+    {
+      "code": "fr",
+      "name": "Français",
+      "short": "FR"
+    },
+    {
+      "code": "ht",
+      "name": "Kreyòl",
+      "short": "HT"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "short": "EN"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "short": "ES"
+    }
+  ],
+  "categories": [
+    {
+      "value": "all",
+      "label": "Tout"
+    },
+    {
+      "value": "hardware",
+      "label": "Informatique"
+    },
+    {
+      "value": "accessories",
+      "label": "Accessoires"
+    },
+    {
+      "value": "fashion",
+      "label": "Mode"
+    }
+  ],
+  "products": [
+    {
+      "id": "hp-elitebook",
+      "name": "Ordinateur HP EliteBook",
+      "description": "Processeur i7, 16 Go RAM, 512 Go SSD. Idéal pour le développement et la bureautique.",
+      "price": 45000,
+      "category": "hardware",
+      "imagePath": "images/hp-celeron.webp",
+      "iconClass": "fa-solid fa-laptop",
+      "colorClass": "text-blue",
+      "badge": "🔥 Populaire"
+    },
+    {
+      "id": "cle-usb-64",
+      "name": "Clé USB 64 Go",
+      "description": "Haute vitesse USB 3.0, coque métallique résistante.",
+      "price": 1250,
+      "category": "accessories",
+      "imagePath": "images/usb-drive.webp",
+      "iconClass": "fa-solid fa-hard-drive",
+      "colorClass": "text-gray",
+      "badge": "Promo"
+    },
+    {
+      "id": "vetements",
+      "name": "Vêtements (Homme & Femme)",
+      "description": "T-shirts, hoodies, et autres vêtements personnalisés de haute qualité.",
+      "price": 0,
+      "category": "fashion",
+      "imagePath": "images/store.webp",
+      "iconClass": "fa-solid fa-shirt",
+      "colorClass": "text-gray",
+      "badge": "Sur mesure"
+    },
+    {
+      "id": "bijoux",
+      "name": "Bijoux Personnalisés",
+      "description": "Création de bijoux uniques — colliers, bracelets, bagues.",
+      "price": 1000,
+      "category": "accessories",
+      "imagePath": "",
+      "iconClass": "fa-solid fa-ring",
+      "colorClass": "text-yellow"
+    }
+  ],
+  "services": [
+    {
+      "id": "conception-graphique",
+      "title": "Conception Graphique",
+      "details": "Design créatif pour tous vos supports marketing : logos, flyers, tasses, bidons, calendriers, et plus.",
+      "price": 750,
+      "iconClass": "fa-solid fa-paintbrush",
+      "colorClass": "text-purple",
+      "imagePath": "images/graphisme.webp"
+    },
+    {
+      "id": "developpement-web",
+      "title": "Développement Web",
+      "details": "Sites internet professionnels, modernes et optimisés mobile. Front-end & Back-end.",
+      "price": 1200,
+      "iconClass": "fa-solid fa-desktop",
+      "colorClass": "text-blue",
+      "imagePath": "images/web.webp"
+    },
+    {
+      "id": "codage-programmation",
+      "title": "Codage & Programmation",
+      "details": "Scripts, logiciels et solutions spécifiques sur mesure pour vos besoins.",
+      "price": 900,
+      "iconClass": "fa-solid fa-code",
+      "colorClass": "text-cyan",
+      "imagePath": "images/code.webp"
+    }
+  ]
+}

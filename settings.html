@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paramètres — PAULYON (espace de gestion)</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Page de réglages internes du site PAULYON.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="canonical" href="https://paulyon.vercel.app/settings.html">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PAULYON">
+  <meta property="og:locale" content="fr_HT">
+  <meta property="og:title" content="PAULYON — Paramètres">
+  <meta property="og:description" content="Page de réglages internes du site PAULYON.">
+  <meta property="og:url" content="https://paulyon.vercel.app/settings.html">
+  <meta property="og:image" content="https://paulyon.vercel.app/images/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PAULYON — Paramètres">
+  <meta name="twitter:description" content="Page de réglages internes du site PAULYON.">
+  <meta name="twitter:image" content="https://paulyon.vercel.app/images/og-cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </noscript>
+  <link rel="stylesheet" href="base.css">
+  <script>
+    if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light-theme');
+  </script>
+</head>
+<body>
+<div class="shell">
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <img src="images/logo.png" alt="PAULYON" width="256" height="256" fetchpriority="high">
+      <div class="brand-text"><h2>Paulyon</h2><span>by Paulyon team</span></div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="index.html" class="nav-item"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9.75 12 3l9 6.75V21a.75.75 0 0 1-.75.75h-4.5V15h-6v6.75H3.75A.75.75 0 0 1 3 21V9.75Z"/></svg>Accueil</a>
+      <div class="nav-label">Boutique</div>
+      <a href="products.html" class="nav-item"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z"/></svg>Produits</a>
+      <a href="services.html" class="nav-item"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09Z"/></svg>Services</a>
+    </nav>
+    <div class="sidebar-footer">Made with ♥ and code</div>
+  </aside>
+
+  <div class="main-wrap">
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+        </button>
+        <span class="topbar-title" data-i18n="h1-parametres">Paramètres</span>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Choix de la langue"></div>
+        <div class="status-pill">
+          <div class="live-dot"></div>
+          <span data-i18n="status-online">System Online</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="page-content">
+
+      <div class="page-hero">
+          <div>
+              <div class="breadcrumb">
+                  <a href="index.html">Accueil</a> <span>/</span> <span class="text-cyan">Paramètres</span>
+              </div>
+              <h1>Paramètres</h1>
+              <p>Gérez vos préférences, la langue et l'apparence du site.</p>
+          </div>
+      </div>
+
+      <section class="section pt-0">
+          <div class="settings-grid">
+
+              <div class="settings-panel">
+                  <div class="settings-panel-head">
+                      <div class="settings-panel-icon"><i class="fa-solid fa-moon"></i></div>
+                      <div>
+                          <h3>Apparence</h3>
+                          <p>Personnalisez le thème de l'application</p>
+                      </div>
+                  </div>
+                  <div class="settings-panel-body">
+                      <div class="settings-row">
+                          <div class="settings-row-label">
+                              <strong>Mode Sombre</strong>
+                              <span>Activer ou désactiver le thème sombre</span>
+                          </div>
+                          <label class="toggle">
+                              <input type="checkbox" id="toggle-theme">
+                              <span class="toggle-slider"></span>
+                          </label>
+                      </div>
+                  </div>
+              </div>
+
+              <div class="settings-panel">
+                  <div class="settings-panel-head">
+                      <div class="settings-panel-icon"><i class="fa-solid fa-globe"></i></div>
+                      <div>
+                          <h3>Langue</h3>
+                          <p>Choisissez votre langue préférée</p>
+                      </div>
+                  </div>
+                  <div class="settings-panel-body">
+                      <div class="lang-grid">
+                        <button class="lang-btn" data-lang="ht">Kreyòl (HT)</button>  
+                        <button class="lang-btn" data-lang="es">Español (ES)</button>
+                        <button class="lang-btn active" data-lang="fr">Français (FR)</button>
+                          <button class="lang-btn" data-lang="en">English (EN)</button>
+                          <button class="lang-btn" data-lang="zh">中文 (ZH)</button>
+                          <button class="lang-btn" data-lang="ar">العربية (AR)</button>
+                           <button class="lang-btn" data-lang="ru">Русский (RU)</button>
+                      </div>
+                  </div>
+              </div>
+
+          </div>
+      </section>
+
+            <footer>
+        <div class="footer-inner">
+          <div class="footer-col">
+            <h4>PAULYON</h4>
+            <p data-i18n="footer-mission">Votre partenaire pour la transformation numérique et la création de produits sur mesure en Haïti.</p>
+            <div class="footer-social" data-social-slot>
+              <a href="https://wa.me/50941172815" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <p><a href="index.html">Accueil</a></p>
+            <p><a href="products.html">Produits</a></p>
+            <p><a href="services.html">Services</a></p>
+            <p><a href="contact.html">Contact</a></p>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <p><a href="mailto:contact.paulyon@gmail.com"><i class="fa-solid fa-envelope" style="margin-right:6px;color:var(--cyan)"></i>contact.paulyon@gmail.com</a></p>
+            <p><a href="https://wa.me/50941172815" rel="noopener"><i class="fa-brands fa-whatsapp" style="margin-right:6px;color:var(--green)"></i>+509 41 17 28 15</a></p>
+            <p style="margin-top:8px;color:var(--t3);font-size:12px"><i class="fa-solid fa-location-dot" style="margin-right:6px"></i>Ruelle Flora, Madeline, Cap-Haïtien</p>
+            <p style="margin-top:8px"><a href="settings.html" style="color:var(--t3);font-size:12px">Espace de gestion</a></p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p data-i18n="footer-copyright">&copy; 2026 PAULYON. Tous droits réservés.</p>
+          <p style="color:var(--t3);font-size:12px">Made with &#9829; in Ha&iuml;ti</p>
+        </div>
+      </footer>
+
+    </div></div></div><script src="app.js" defer></script>
+<script>
+  // 1. Sidebar toggle (Menu Mobile)
+  const sidebar  = document.getElementById('sidebar');
+  const overlay  = document.getElementById('sidebarOverlay');
+  const hamburger = document.getElementById('hamburgerBtn');
+
+  function toggleSidebar() {
+    sidebar.classList.toggle('open');
+    overlay.classList.toggle('active');
+  }
+
+  hamburger?.addEventListener('click', toggleSidebar);
+  overlay?.addEventListener('click', toggleSidebar);
+
+  // 2. Logique des Paramètres (Thème & Langue)
+  document.addEventListener("DOMContentLoaded", () => {
+      
+      // --- GESTION DU THÈME AVEC SAUVEGARDE ---
+      const themeToggle = document.getElementById('toggle-theme');
+      
+      // Vérifier si un thème clair était déjà sauvegardé
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light') {
+          document.documentElement.classList.add('light-theme');
+          themeToggle.checked = false; // Le bouton est décoché pour le mode clair
+      } else {
+          themeToggle.checked = true; // Mode sombre par défaut
+      }
+
+      if (themeToggle) {
+          themeToggle.addEventListener('change', function() {
+              if(this.checked) {
+                  // Mode Sombre
+                  document.documentElement.classList.remove('light-theme');
+                  localStorage.setItem('theme', 'dark');
+              } else {
+                  // Mode Clair
+                  document.documentElement.classList.add('light-theme');
+                  localStorage.setItem('theme', 'light');
+              }
+          });
+      }
+
+      // --- GESTION DE LA LANGUE VISUELLE ---
+      const langBtns = document.querySelectorAll('.lang-btn');
+      const currentLang = localStorage.getItem('lang') || 'fr';
+      
+      langBtns.forEach(btn => {
+          if (btn.getAttribute('data-lang') === currentLang) {
+              btn.classList.add('active');
+          } else {
+              btn.classList.remove('active');
+          }
+
+          btn.addEventListener('click', function() {
+              langBtns.forEach(b => b.classList.remove('active'));
+              this.classList.add('active');
+              
+              const lang = this.getAttribute('data-lang');
+              // L'appel à setLanguage doit se faire via ton app.js si la fonction est exportée/globale.
+              // Sinon on sauvegarde juste pour le moment
+              localStorage.setItem('lang', lang);
+              location.reload(); // Recharge la page pour appliquer la langue depuis app.js
+          });
+      });
+  });
+</script>
+</body>
+</html>

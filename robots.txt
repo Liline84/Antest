@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /settings.html
+
+Sitemap: https://paulyon.vercel.app/sitemap.xml
